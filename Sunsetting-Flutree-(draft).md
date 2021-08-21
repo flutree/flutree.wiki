@@ -10,4 +10,4 @@ Flutree is no longer generating enough revenue to support the costs of maintaini
 
 ## So, what's next?
 
-Move on and reconstruct a better business model.
+Move on and (perhaps) reconstruct a better business model.
