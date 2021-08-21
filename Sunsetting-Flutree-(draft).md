@@ -6,7 +6,7 @@ Meanwhile, https://flutree.web.app will continue serving visitors until 31 Augus
 
 ## Why are you doing this?
 
-Flutree is no longer generating enough revenue to support the costs of maintaining it. We received a tremendous number of visitors that makes the hosting costs went beyond the roof.
+Flutree is no longer generating enough revenue to support the costs of maintaining it. We received a tremendous number of visitors that makes the hosting costs went beyond the roof. On the other hand, we didn't gain enough ads impressions from the app.
 
 ## So, what's next?
 
