@@ -1,9 +1,13 @@
-It is hard decision to make, Flutree just reached 50,000 installs milestone, and yet so close to celebrate the anniversary date, but the time has come to finally say goodbye.
+Flutree has reached 50,000 installs, yet close to celebrating the anniversary date, but the time has come to finally say goodbye.
 
-Today, Flutree's mobile and web will no longer be available for download in the Google Play Store or on flutree.studio site. That's mean, users can create a new profile or update the existing one.
+It is a difficult decision to make. Tonight, Flutree's mobile and web will no longer be available for download in the Google Play Store or accessible on the https://flutree.studio site. That means users no longer can create a new profile or update the existing one.
 
-Meanwhile, flutree.web.app, will continue serving visitors up until 29 August 2021. 
+Meanwhile, https://flutree.web.app will continue serving visitors until 31 August 2021. Please migrate to another service to avoid any inconvenience.
 
 ## Why are you doing this?
 
-Flutree is no longer generating enough revenue to support the costs of maintaining it. This past several month has been tough for me
+Flutree is no longer generating enough revenue to support the costs of maintaining it. We received a tremendous number of visitors that makes the hosting costs went beyond the roof.
+
+## So, what's next?
+
+Move on and reconstruct a better business model.
